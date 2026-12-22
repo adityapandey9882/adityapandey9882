@@ -10,7 +10,6 @@
   <a href="https://adityathecoder.in"><img src="https://img.shields.io/badge/adityathecoder.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://whatsupbharat.com"><img src="https://img.shields.io/badge/whatsupbharat.com-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsUp Bharat" /></a>
   <a href="https://leetcode.com/u/Adityapandey_1198/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/pandeydk82"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <img src="https://komarev.com/ghpvc/?username=adityapandey9882&label=VISITORS&color=db2777&style=for-the-badge" alt="Visitors" />
 </p>
 
