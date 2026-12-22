@@ -7,7 +7,8 @@
 
 <p>
   <a href="https://www.linkedin.com/in/aditya-devp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://adityapandey9882.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://adityathecoder.in"><img src="https://img.shields.io/badge/adityathecoder.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://whatsupbharat.com"><img src="https://img.shields.io/badge/whatsupbharat.com-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsUp Bharat" /></a>
   <a href="https://leetcode.com/u/Adityapandey_1198/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.codechef.com/users/pandeydk82"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <img src="https://komarev.com/ghpvc/?username=adityapandey9882&label=VISITORS&color=db2777&style=for-the-badge" alt="Visitors" />
@@ -25,7 +26,7 @@
 
 I'm a **full stack engineer** in my final year of B.Tech CSE. I like taking an idea all the way: product screens, admin panels, APIs, databases, real-time systems and the server it runs on.
 
-- 🔭 **Building** &nbsp;[WhatsUp Bharat](https://github.com/adityapandey9882/WhatsUp-Bharat), a real-time messaging platform for India
+- 🔭 **Building** &nbsp;[WhatsUp Bharat](https://whatsupbharat.com), a real-time messaging platform for India
 - ⚙️ **Backend** &nbsp;Kotlin · Ktor · Spring Boot · Node.js · Kafka
 - 🎨 **Frontend** &nbsp;Next.js · React · TypeScript · Tailwind
 - 🗄️ **Data** &nbsp;PostgreSQL · MySQL · MongoDB · Supabase
@@ -44,7 +45,8 @@ I'm a **full stack engineer** in my final year of B.Tech CSE. I like taking an i
 data class Engineer(
     val name: String = "Aditya Pandey",
     val role: String = "Full Stack Engineer",
-    val building: String = "WhatsUp Bharat",
+    val building: String = "whatsupbharat.com",
+    val website: String = "adityathecoder.in",
     val stack: List<String> = listOf("Kotlin", "Next.js", "TypeScript", "PostgreSQL", "Kafka"),
     val motto: String = "Ship it, measure it, make it better",
 )
@@ -52,7 +54,7 @@ data class Engineer(
 
 <!-- ═══════════════════════════════ SPOTLIGHT ═══════════════════════════════ -->
 
-## 💬 Spotlight: WhatsUp Bharat
+## 💬 Spotlight: [WhatsUp Bharat](https://whatsupbharat.com)
 
 <table>
 <tr>
@@ -77,6 +79,11 @@ data class Engineer(
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
+</p>
+
+<p>
+<a href="https://whatsupbharat.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Open%20whatsupbharat.com-22C55E?style=for-the-badge" alt="Open whatsupbharat.com" /></a>
+<a href="https://github.com/adityapandey9882/WhatsUp-Bharat"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 </p>
 
 </td>
@@ -117,33 +124,38 @@ data class Engineer(
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/adityapandey9882/indiantrademart-backend">🏬 Indian Trade Mart</a></h3>
-      <p>B2B marketplace for buyers and sellers. Spring Boot 3 backend on Java 21 with MySQL, and a Next.js frontend (<a href="https://github.com/adityapandey9882/indiantrademartV4">V4</a>).</p>
+      <h3><a href="https://indiantrademart.com">🏬 Indian Trade Mart</a></h3>
+      <p>B2B marketplace to find verified manufacturers, suppliers and exporters across India and request quotes. Spring Boot 3 backend on Java 21 with MySQL, and a Next.js frontend (<a href="https://github.com/adityapandey9882/indiantrademartV4">V4</a>).</p>
       <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <p><a href="https://indiantrademart.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20indiantrademart.com-22C55E?style=for-the-badge" alt="indiantrademart.com" /></a> <a href="https://github.com/adityapandey9882/indiantrademart-backend"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/adityapandey9882/erp-backend">🏢 Company ERP</a></h3>
-      <p>Company management ERP API with modular feature folders, built with Express and TypeScript on PostgreSQL and Supabase.</p>
+      <h3><a href="https://ultimateenterprise.org">🏢 Ultimate Enterprise ERP</a></h3>
+      <p>Customisable ERP, CRM and HRMS platform for companies. Modular Express + TypeScript API on PostgreSQL and Supabase.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <p><a href="https://ultimateenterprise.org"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20ultimateenterprise.org-22C55E?style=for-the-badge" alt="ultimateenterprise.org" /></a> <a href="https://github.com/adityapandey9882/erp-backend"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/adityapandey9882/Blinkit-Ecommerce-Mern-Stack">🛒 Blinkit E-commerce</a></h3>
-      <p>Grocery delivery store on the MERN stack: catalogue, cart, orders and an admin side. <a href="https://blinkit-ecommerce-application.netlify.app/">Live demo ↗</a></p>
+      <p>Grocery delivery store on the MERN stack: catalogue, cart, orders and an admin side.</p>
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <p><a href="https://blinkit-ecommerce-application.netlify.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20demo-22C55E?style=for-the-badge" alt="Live demo" /></a> <a href="https://github.com/adityapandey9882/Blinkit-Ecommerce-Mern-Stack"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/adityapandey9882/Aditya-Pandey-Portfolio">✨ Portfolio + CMS</a></h3>
+      <h3><a href="https://adityathecoder.in">✨ adityathecoder.in</a></h3>
       <p>Personal portfolio on Next.js 16 with Framer Motion, and a built-in admin page to edit content with JSON import / export.</p>
       <img src="https://img.shields.io/badge/Next.js%2016-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+      <p><a href="https://adityathecoder.in"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20adityathecoder.in-22C55E?style=for-the-badge" alt="adityathecoder.in" /></a> <a href="https://github.com/adityapandey9882/Aditya-Pandey-Portfolio"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/adityapandey9882/Dikshone-Edutech">📚 DikshaOne Edutech</a></h3>
-      <p>Education website built with React. <a href="https://dikshaone-edutech.netlify.app/">Live demo ↗</a></p>
+      <p>Education website built with React.</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
+      <p><a href="https://dikshaone-edutech.netlify.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20demo-22C55E?style=for-the-badge" alt="Live demo" /></a> <a href="https://github.com/adityapandey9882/Dikshone-Edutech"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/adityapandey9882?tab=repositories">📂 And more…</a></h3>
